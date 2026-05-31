@@ -1,0 +1,103 @@
+export const ru = {
+  layout: {
+    appTitle: 'Смета онлайн',
+    themeDark: 'Темная',
+    themeLabel: 'Тема',
+    themeLight: 'Светлая',
+  },
+  navigation: {
+    workLog: 'Журнал работ',
+  },
+  workLogPage: {
+    feedback: {
+      createEntryError: 'Не удалось сохранить запись журнала.',
+      createEntrySuccess: 'Запись журнала сохранена.',
+      createWorkTypeError: 'Не удалось сохранить вид работ.',
+      createWorkTypeSuccess: 'Вид работ сохранен в справочник.',
+      deleteEntryError: 'Не удалось удалить запись журнала.',
+      deleteEntrySuccess: 'Запись журнала удалена.',
+      loadEntriesError: 'Не удалось загрузить записи журнала.',
+      loadWorkTypesError: 'Не удалось загрузить справочник видов работ.',
+      updateEntryError: 'Не удалось обновить запись журнала.',
+      updateEntrySuccess: 'Запись журнала обновлена.',
+    },
+    drawer: {
+      cancelButton: 'Отмена',
+      createButton: 'Сохранить запись',
+      createTitle: 'Новая запись журнала',
+      editTitle: 'Редактирование записи',
+      updateButton: 'Сохранить изменения',
+    },
+    empty: {
+      addButton: 'Добавить запись',
+      description: 'Пока нет записей, подходящих под выбранный фильтр.',
+      title: 'Журнал пуст',
+    },
+    form: {
+      labels: {
+        performerName: 'Исполнитель',
+        volumeAmount: 'Объем',
+        volumeUnit: 'Единица измерения',
+        workDate: 'Дата выполнения',
+        workTypeId: 'Вид работ',
+      },
+      placeholders: {
+        performerName: 'Введите ФИО исполнителя',
+        volumeAmount: 'Например, 24',
+        volumeUnit: 'Например, м2',
+        workDate: 'Выберите дату',
+        workTypeId: 'Выберите вид работ',
+      },
+      validation: {
+        performerNameRequired: 'Укажите исполнителя',
+        volumeAmountRequired: 'Укажите объем',
+        volumeUnitRequired: 'Укажите единицу измерения',
+        workDateRequired: 'Укажите дату выполнения',
+        workTypeIdRequired: 'Выберите вид работ',
+      },
+    },
+    header: {
+      addButton: 'Добавить запись',
+      subtitle: 'Фиксируйте выполненные работы по дням, фильтруйте записи по дате и пополняйте справочник видов работ без выхода со страницы.',
+      title: 'Журнал работ',
+    },
+    table: {
+      actions: {
+        delete: 'Удалить',
+        deleteCancel: 'Отмена',
+        deleteConfirm: 'Удалить',
+        deleteTitle: 'Удалить запись из журнала?',
+        edit: 'Редактировать',
+      },
+      columns: {
+        actions: 'Действия',
+        date: 'Дата',
+        performer: 'Исполнитель',
+        volume: 'Объем',
+        workType: 'Вид работ',
+      },
+    },
+    filters: {
+      dateRangeLabel: 'Дата',
+      endPlaceholder: 'По',
+      resetButton: 'Сбросить фильтры',
+      searchLabel: 'Поиск',
+      searchPlaceholder: 'Поиск по виду работ и исполнителю',
+      startPlaceholder: 'С',
+      title: 'Фильтры',
+      workTypesLabel: 'Виды работ',
+      workTypesPlaceholder: 'Выберите виды работ',
+    },
+    toolbar: {
+      dateRangeLabel: 'Дата',
+      endPlaceholder: 'По',
+      resetButton: 'Сбросить фильтр',
+      startPlaceholder: 'С',
+    },
+    workTypes: {
+      addButton: 'Сохранить в справочник',
+      inputLabel: 'Нет нужного вида работ?',
+      inputPlaceholder: 'Например, монтаж кровли',
+    },
+  },
+} as const;
