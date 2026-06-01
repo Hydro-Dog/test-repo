@@ -118,6 +118,11 @@ export function useWorkLogPageUiState() {
 
   useEffect(() => {
     const normalizedSearchValue = debouncedSearchValue.trim() || undefined;
+    const currentSearchValue = searchValue.trim() || undefined;
+
+    if (normalizedSearchValue !== currentSearchValue) {
+      return;
+    }
 
     if (normalizedSearchValue !== queryState.search) {
       updateSearchParams({
@@ -125,7 +130,7 @@ export function useWorkLogPageUiState() {
         search: normalizedSearchValue,
       });
     }
-  }, [debouncedSearchValue, queryState.search]);
+  }, [debouncedSearchValue, queryState.search, searchValue]);
 
   function updateSearchParams(nextValues: Partial<WorkLogQueryState>) {
     setSearchParams(
